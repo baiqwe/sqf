@@ -1,0 +1,8 @@
+# Redirect www to non-www
+www.example.com/* https://example.com/:splat 301!
+
+# Redirect old URLs to new URLs
+# /old-page /new-page 301
+
+# Custom 404 page
+404 /404.html
